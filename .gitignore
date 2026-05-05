@@ -1,0 +1,52 @@
+# OS Files
+.DS_Store
+Thumbs.db
+.gradle
+.classpath
+.project
+.settings
+
+# Student Submissions
+*.mp4
+*.m4a
+*.wav
+*.mov
+*.avi
+
+# Word/Office Files (local scratch only)
+~$*
+.~*
+*.tmp
+
+# Authentication & Credentials
+.env
+.env.local
+credentials.json
+secrets.json
+config.local.json
+
+# Canvas/LMS Exports
+*.imscc
+*.zip
+export/
+
+# Build artifacts
+node_modules/
+dist/
+build/
+.next/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary Files
+*.log
+.cache/
+
+# Student recordings (store on OneDrive instead)
+recordings/
+uploads/
+
